@@ -1,3 +1,22 @@
+.colonnes {
+    display: flex;
+    gap: 24px;
+}
+
+.colonnes article {
+    flex: 2;
+}
+
+.colonnes aside {
+    flex: 1;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
 body {
     font-family: Arial, sans-serif;
     color: darkslategray;
@@ -20,9 +39,11 @@ li {
     color: seagreen;
 }
 
-li {
-    margin-bottom: 4px;
-    color: black;
+nav ul {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
 }
 
 #race-vedette {
@@ -34,13 +55,17 @@ li {
 }
 
 nav ul {
+    display: flex;
+    gap: 16px;
     list-style: none;
     padding: 0;
 }
 
-nav li {
-    display: inline-block;
-    margin-right: 16px;
+nav ul {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
 }
 
 nav a {
