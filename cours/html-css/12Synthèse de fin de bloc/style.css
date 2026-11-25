@@ -1,0 +1,104 @@
+/* Sélecteur de balise */
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+    background-color: #17130f;
+    color: #ece4d6;
+}
+
+header {
+    background-color: #0d0a07;
+    padding: 1rem 2rem;
+    border-bottom: 2px solid #c8892b;
+}
+
+h1 {
+    margin: 0 0 0.5rem 0;
+    color: #e6a63c;
+}
+
+h2 {
+    color: #e6a63c;
+    border-bottom: 1px solid #4a3a27;
+    padding-bottom: 0.3rem;
+}
+
+h3 {
+    color: #f0d9b0;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+}
+
+a {
+    color: #e6a63c;
+}
+
+/* Menu aligné horizontalement avec Flexbox */
+.menu {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Sélecteur de classe */
+.menu a {
+    text-decoration: none;
+    color: #ece4d6;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+}
+
+.menu a:hover,
+.menu a:focus {
+    background-color: #c8892b;
+    color: #0d0a07;
+}
+
+.liste-elements {
+    padding-left: 1.5rem;
+}
+
+figure {
+    margin: 1.5rem 0;
+    text-align: center;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #4a3a27;
+}
+
+figcaption {
+    font-style: italic;
+    color: #b3a58e;
+    margin-top: 0.5rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #0d0a07;
+    border-top: 2px solid #c8892b;
+}
+
+.liste-etapes {
+    padding-left: 1.5rem;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+/* Le menu passe à la ligne sur petit écran */
+.menu {
+    flex-wrap: wrap;
+}
