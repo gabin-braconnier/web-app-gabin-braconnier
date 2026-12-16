@@ -12,27 +12,31 @@ $lignesTableau = '';
 foreach ($joueurs as $joueur) {
     $lignesTableau .= '<tr><td>' . htmlspecialchars($joueur['pseudo']) . '</td><td>' . htmlspecialchars($joueur['poste']) . '</td><td>' . htmlspecialchars($joueur['nom_equipe']) . '</td></tr>';
 }
+?>
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
-  <meta charset="UTF-8">
-  <title>Liste des joueurs</title>
-  <link rel="stylesheet" href="../../assets/styles/style.css">
+    <meta charset="UTF-8">
+    <title>Liste des joueurs</title>
+    <link rel="stylesheet" href="../../assets/styles/style.css">
 </head>
+
 <body>
-  <h1>Joueurs inscrits</h1>
-  <p><a href="ajouter-joueur.php">Ajouter un joueur</a></p>
-  <table>
-    <thead>
-      <tr>
-        <th>Pseudo</th>
-        <th>Poste</th>
-        <th>Équipe</th>
-      </tr>
-    </thead>
-    <tbody>
-      <?php echo $lignesTableau; ?>
-    </tbody>
-  </table>
+    <h1>Joueurs inscrits</h1>
+    <p><a href="ajouter-joueur.php">Ajouter un joueur</a></p>
+    <table>
+        <thead>
+            <tr>
+                <th>Pseudo</th>
+                <th>Poste</th>
+                <th>Équipe</th>
+            </tr>
+        </thead>
+        <tbody>
+            <?php echo $lignesTableau; ?>
+        </tbody>
+    </table>
 </body>
+
 </html>
