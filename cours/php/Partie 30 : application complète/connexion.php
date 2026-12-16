@@ -32,7 +32,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 $titrePage = 'Connexion';
-include 'entete.php';
 ?>
 <h1>Connexion</h1>
 <?php if ($messageErreur !== '') { ?>

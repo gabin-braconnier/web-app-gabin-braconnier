@@ -35,6 +35,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit;
     }
 }
+include 'entete.php';
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -57,6 +58,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <input type="number" id="score_saison" name="score_saison" value="<?php echo $joueur['score_saison']; ?>" min="0" required>
         <button type="submit">Enregistrer les modifications</button>
     </form>
+    <?php include 'pied.php'; ?>
+
 </body>
 
 </html>

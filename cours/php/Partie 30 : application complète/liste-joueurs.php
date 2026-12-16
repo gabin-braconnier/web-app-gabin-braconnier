@@ -14,6 +14,7 @@ $lignesTableau = '';
 foreach ($joueurs as $joueur) {
     $lignesTableau .= '<tr><td>' . htmlspecialchars($joueur['pseudo']) . '</td><td>' . $joueur['score_saison'] . '</td><td>' . htmlspecialchars($joueur['nom_equipe']) . '</td><td><a href="modifier-joueur.php?id=' . $joueur['id_joueur'] . '">Modifier</a></td><td><a href="supprimer-joueur.php?id=' . $joueur['id_joueur'] . '">Supprimer</a></td></tr>';
 }
+include 'entete.php';
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -40,6 +41,8 @@ foreach ($joueurs as $joueur) {
             <?php echo $lignesTableau; ?>
         </tbody>
     </table>
+    <?php include 'pied.php'; ?>
+
 </body>
 
 </html>

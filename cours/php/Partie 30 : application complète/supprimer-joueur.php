@@ -22,6 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     header('Location: liste-joueurs.php');
     exit;
 }
+include 'entete.php';
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -38,6 +39,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <form method="post" action="supprimer-joueur.php?id=<?php echo $idJoueur; ?>">
         <button type="submit" class="danger">Supprimer définitivement</button>
     </form>
+    <?php include 'pied.php'; ?>
+
 </body>
 
 </html>

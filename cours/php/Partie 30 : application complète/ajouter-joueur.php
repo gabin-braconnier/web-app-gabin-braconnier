@@ -1,4 +1,5 @@
 <?php
+require 'garde.php';
 try {
     $pdo = new PDO('mysql:host=db;dbname=esport;charset=utf8mb4', 'root', 'root');
 } catch (PDOException $exception) {
@@ -44,6 +45,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
     }
 }
+include 'entete.php';
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -79,6 +81,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </select>
         <button type="submit">Ajouter</button>
     </form>
+    <?php include 'pied.php'; ?>
+
 </body>
 
 </html>
