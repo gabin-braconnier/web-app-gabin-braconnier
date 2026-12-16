@@ -37,3 +37,31 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
     }
 }
+?>
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ajouter un logo</title>
+    <link rel="stylesheet" href="../../assets/styles/style.css">
+</head>
+
+<body>
+    <h1>Ajouter un logo d'équipe</h1>
+    <?php if ($messageErreur !== '') : ?>
+        <p><?php echo htmlspecialchars($messageErreur); ?></p>
+    <?php endif; ?>
+    <form method="post" action="ajouter-logo.php" enctype="multipart/form-data">
+        <label for="id_equipe">Équipe :</label>
+        <select id="id_equipe" name="id_equipe" required>
+            <option value="">— Choisir une équipe —</option>
+            <?php echo $optionsEquipes; ?>
+        </select>
+        <label for="logo">Fichier du logo :</label>
+        <input type="file" id="logo" name="logo" accept="image/*" required>
+        <button type="submit">Déposer le logo</button>
+    </form>
+</body>
+
+</html>
